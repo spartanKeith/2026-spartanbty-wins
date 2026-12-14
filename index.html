@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Spartan BTY Wrapped</title>
+<meta name="claude:search" content="A year-in-review story for a faith-centered company team, told one bold full-color screen at a time like a music app's year-end wrapped. Editorial poster look in petrol, oxblood, ember and sand with huge condensed type, italic serif accents, film grain, scrolling tickers, a spinning badge and photo card packs that open and reveal cards one at a time. Viewers scroll down through the year's word, top gatherings, platforms, books, preachers and a Christ-centered closing, and can share their favorite event and a book they finished.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--co:#123c45;--bu:#eadfcd;--re:#6b1e23;--pi:#cfdcdc;--of:#f5f1ea;--ink:#1a1a1a;--em:#e4572e}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--co);color:var(--bu);font:17px/1.5 "Inter Tight",system-ui,sans-serif;overflow:hidden;letter-spacing:-.01em}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:8;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.d{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;margin:0 0 .3em}
+.sr{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+p{margin:0 0 .8em;max-width:36ch}
+button,input,select,textarea{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+#deck{height:100%;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior:contain}
+#deck::-webkit-scrollbar{display:none}
+.s{height:100%;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;padding:clamp(40px,7dvh,64px) max(20px,6vw) clamp(80px,12dvh,100px);position:relative}
+.in{width:100%;max-width:680px;margin:auto;position:relative;z-index:1;transform-origin:50% 0}
+.s.fit{justify-content:flex-start}.s.fit .in{margin:0 auto}
+.tag{display:inline-block;border:1.5px solid currentColor;border-radius:99px;padding:5px 14px;font-weight:500;font-size:14px;margin-bottom:18px}
+.lead{font-size:clamp(19px,3.6vw,24px);font-weight:500;line-height:1.3}
+.h{font-size:clamp(44px,10vw,84px)}
+.hm{font-size:clamp(34px,7vw,58px)}
+.huge{font-size:clamp(68px,17vw,150px)}
+.out{color:transparent;-webkit-text-stroke:2px var(--fg)}
+.q{margin:22px 0 0;max-width:30ch}
+.q p{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(22px,4.2vw,30px);line-height:1.2;max-width:none;margin:0 0 10px}
+.q b{font-weight:500;font-size:14px;border-top:1.5px solid currentColor;padding-top:8px;display:inline-block}
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,var(--gl) 0,transparent 68%);opacity:.55;animation:drift 16s ease-in-out infinite alternate}
+.glow.a{width:90vmin;height:90vmin;right:-35vmin;top:-35vmin}
+.glow.b{width:70vmin;height:70vmin;left:-30vmin;bottom:-30vmin;animation-duration:20s;animation-direction:alternate-reverse}
+.mq{position:absolute;left:-5%;right:-5%;white-space:nowrap;overflow:hidden;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(28px,6vw,52px);line-height:1;padding:10px 0;background:var(--mb);color:var(--mc)}
+.mq span{display:inline-block;animation:mq 22s linear infinite;padding-right:.4em}
+.mq.r span{animation-direction:reverse}
+#nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-bottom,0px));z-index:6;pointer-events:none}
+#nav button{pointer-events:auto;min-width:52px;height:50px;border-radius:99px;border:1.5px solid var(--fgc,#fff);background:transparent;color:var(--fgc,#fff);font-weight:700;padding:0 20px;cursor:pointer;transition:background .2s,color .2s}
+#nav button:hover{background:var(--fgc,#fff);color:var(--bgc,#000)}
+#nav button:focus-visible,.s :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#nav button[disabled]{opacity:.3}
+#count{color:var(--fgc,#fff);font-weight:500;font-size:14px;opacity:.8}
+@keyframes drift{to{transform:translate(-8vmin,7vmin) scale(1.15)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(40px);clip-path:inset(-30% -30% 100% -30%)}to{opacity:1;transform:none;clip-path:inset(-30%)}}
+@keyframes zoom{from{opacity:0;transform:scale(1.35);letter-spacing:.06em}to{opacity:1;transform:none}}
+@keyframes side{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+.s .in>*{opacity:0}
+.s.seen .in>*{animation:up .8s cubic-bezier(.16,1,.3,1) forwards}
+.s.seen .in>*:nth-child(2){animation-delay:.12s}.s.seen .in>*:nth-child(3){animation-delay:.24s}.s.seen .in>*:nth-child(4){animation-delay:.36s}.s.seen .in>*:nth-child(5){animation-delay:.48s}.s.seen .in>*:nth-child(6){animation-delay:.6s}.s.seen .in>*:nth-child(n+7){animation-delay:.72s}
+.s.seen .in>.zm{animation:zoom 1.1s cubic-bezier(.16,1,.3,1) .2s forwards}
+.s.seen .st>*{animation:side .6s cubic-bezier(.16,1,.3,1) both}
+.s.seen .st>*:nth-child(1){animation-delay:.35s}.s.seen .st>*:nth-child(2){animation-delay:.47s}.s.seen .st>*:nth-child(3){animation-delay:.59s}.s.seen .st>*:nth-child(4){animation-delay:.71s}.s.seen .st>*:nth-child(5){animation-delay:.83s}.s.seen .st>*:nth-child(n+6){animation-delay:.95s}
+}
+</style>
+<main id="deck" tabindex="-1">
+
+<!-- Intro -->
+<style>
+.badge{position:absolute;right:max(16px,5vw);bottom:110px;width:clamp(110px,22vw,160px);z-index:1;color:var(--fg)}
+.badge svg{width:100%;height:auto;animation:spin 18s linear infinite;display:block}
+.badge b{position:absolute;inset:0;display:grid;place-items:center;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:clamp(30px,6vw,44px)}
+.logo{display:block;width:clamp(200px,48vw,340px);height:auto;margin:0 0 22px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-weight:700;background:var(--fg);color:var(--bg);padding:13px 22px;border-radius:99px}
+</style>
+<section class="s" style="--bg:var(--co);--fg:var(--bu);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div><div class="mq" style="top:0;--mb:var(--bu);--mc:var(--co)"><span>2026 wrapped ✶ spartan bty ✶ refiner's fire ✶ 2026 wrapped ✶ spartan bty ✶ refiner's fire ✶ </span><span>2026 wrapped ✶ spartan bty ✶ refiner's fire ✶ 2026 wrapped ✶ spartan bty ✶ refiner's fire ✶ </span></div></div>
+<div class="in">
+<img class="logo" src="logo/logo-white.png" alt="Better Than Yesterday" width="1200" height="183">
+<span class="tag">Spartan BTY Inc. · 2026</span>
+<h1 class="d h">Buckle up, <span class="sr">Team!</span></h1>
+<p class="lead">This is your 2026 Spartan BTY Wrapped.</p>
+<p>Let's dive into our year with Jesus.</p>
+<span class="cta">Scroll down to begin ↓</span>
+</div>
+<div class="badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><text font-family="Inter Tight" font-weight="700" font-size="15" letter-spacing="2.2" fill="currentColor"><textPath href="#c">YEAR WITH JESUS ✶ YEAR WITH JESUS ✶ YEAR WITH JESUS ✶</textPath></text></svg><b>'26</b></div>
+</section>
+
+<!-- Section 1 -->
+<section class="s" style="--bg:var(--of);--fg:var(--ink);--gl:#e8b4a8">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<p class="lead">Let's start at the very beginning…</p>
+<h2 class="d huge zm" style="color:var(--em)">January<br>2026</h2>
+</div>
+</section>
+
+<section class="s" style="--bg:var(--re);--fg:var(--of);--gl:#d9a441">
+<div class="fx"><div class="glow b"></div><div class="mq r" style="bottom:90px;--mb:var(--bu);--mc:var(--re)"><span>refiner's fire ✶ refiner's fire ✶ refiner's fire ✶ refiner's fire ✶ </span><span>refiner's fire ✶ refiner's fire ✶ refiner's fire ✶ refiner's fire ✶ </span></div></div>
+<div class="in">
+<p class="lead">In January, God gave us a word for the year:</p>
+<h2 class="d huge zm" style="margin:0">Refiner's</h2>
+<h2 class="d huge out">Fire</h2>
+</div>
+</section>
+
+<style>
+.photo{position:relative;aspect-ratio:16/10;max-height:30dvh;width:100%;border-radius:22px;overflow:hidden;background:radial-gradient(120% 90% at 70% 30%,#f0c27a 0,#e4572e 35%,#6b1e23 65%,#123c45 100%);display:flex;align-items:flex-end;padding:16px;margin-bottom:20px}
+.photo .d{position:absolute;inset:auto 0 -6% 0;text-align:center;font-size:min(20vw,16dvh,150px);color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.85);margin:0}
+.photo small{position:relative;background:rgba(255,255,255,.9);color:var(--ink);font-size:13px;font-weight:500;padding:4px 10px;border-radius:99px}
+</style>
+<section class="s" style="--bg:var(--bu);--fg:var(--co);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<div class="photo"><span class="d">Peniel</span><small>Photo spot: Peniel</small></div>
+<p class="lead">And He gave it to us in a place called <span class="sr" style="font-size:1.3em">Peniel.</span></p>
+<blockquote class="q"><p>“So Jacob called the name of the place Peniel, saying, ‘For I have seen God face to face, and yet my life has been delivered.’”</p><b>Genesis 32:30 (ESV)</b></blockquote>
+</div>
+</section>
+
+<!-- Section 2 -->
+<section class="s" style="--bg:var(--pi);--fg:var(--ink);--gl:#e4572e">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<p class="lead">Through every fire this year, one thing stayed true:</p>
+<h2 class="d hm" style="color:var(--re)">God's love for us is <span class="sr">more than enough.</span></h2>
+<blockquote class="q"><p>“My grace is sufficient for you.”</p><b>2 Corinthians 12:9</b></blockquote>
+</div>
+</section>
+
+<!-- Section 3 -->
+<section class="s" style="--bg:var(--co);--fg:var(--bu);--gl:#e8b4a8">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<p class="lead">How do we know?</p>
+<h2 class="d h zm">Because you're <span class="sr">still here.</span></h2>
+<p class="lead">Still in His dwelling place.<br>Still giving your time to Him.</p>
+</div>
+</section>
+
+<!-- Section 4 -->
+<style>
+.pk{position:relative;height:clamp(300px,58dvh,600px);margin:14px auto 0;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pk>*{grid-area:1/1}
+.pack{position:relative;width:min(300px,70vw,calc(66vh*.55));aspect-ratio:5/8;color:#f5f1ea;text-align:center;transition:opacity .3s}
+.pack>div{position:absolute;left:0;right:0;background:linear-gradient(150deg,#6b1e23 0,#123c45 55%,#e4572e 120%);background-size:100% 160%;overflow:hidden;box-shadow:0 22px 40px rgba(0,0,0,.35);transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .6s}
+.pack .tp{top:0;height:17%;border-radius:12px 12px 0 0;background-position:0 0;border-bottom:2px dashed rgba(245,241,234,.5)}
+.pack .bd{top:17%;bottom:0;border-radius:0 0 12px 12px;background-position:0 30%;display:grid;align-content:center;gap:6px;padding:14px}
+.pack .tp::before,.pack .bd::after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,rgba(245,241,234,.35) 0 3px,transparent 3px 7px)}
+.pack .tp::before{top:0}.pack .bd::after{bottom:0}
+.sh{position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.4) 47%,transparent 60%);background-size:260% 100%;animation:sheen 3.2s ease-in-out infinite}
+.pack small{font-size:12px;font-weight:700;opacity:.85}
+.pack strong{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(36px,9vw,56px);line-height:.95}
+.pack i{font-family:"Instrument Serif",serif;font-size:20px}
+.pack em{font-style:normal;font-size:13px;font-weight:700;justify-self:center;margin-top:6px;animation:pulse 1.8s ease-in-out infinite}
+.pk.open .tp{transform:translate(40px,-140px) rotate(22deg);opacity:0}
+.pk.open .bd{transform:translateY(70%) scale(.9);opacity:0}
+.stack{position:relative;width:min(320px,74vw,calc(66vh*.5));aspect-ratio:5/7;display:none;perspective:1400px}
+.pk.cards .stack{display:block}.pk.cards .pack{display:none}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .5s;transform:translateY(calc(var(--o)*7px)) rotate(calc(var(--o)*-2.5deg)) rotateY(var(--ry,0deg))}
+.card.flip{--ry:180deg}
+.card.gone{transform:translate(130%,-12%) rotate(24deg) rotateY(180deg);opacity:0;pointer-events:none}
+.card>div{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;box-shadow:0 18px 36px rgba(0,0,0,.3)}
+.card .bk{background:#f5f1ea;border:6px solid #123c45;display:grid;place-items:center;color:#123c45;text-align:center}
+.bkl{width:78%;height:auto;display:block}
+.card .bk::before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(18,60,69,.3);border-radius:10px}
+.card .bk b{font-family:"Instrument Serif",serif;font-weight:400;font-size:64px;line-height:1}
+.card .bk small{display:block;font-size:12px;font-weight:700;margin-top:4px}
+.card .fr{transform:rotateY(180deg);padding:7px;background:conic-gradient(from 200deg,#e8b4a8,#d9a441,#f5f1ea,#2f6f7a,#e8b4a8)}
+.art{position:relative;height:100%;border-radius:11px;overflow:hidden;background:radial-gradient(110% 80% at 75% 15%,var(--a) 0,var(--b) 78%);display:flex;flex-direction:column;justify-content:space-between;padding:14px;color:#fff}
+.art small{font-size:12px;font-weight:700;opacity:.85}
+.art span{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(26px,6.5vw,40px);overflow-wrap:anywhere;line-height:1}
+.art u{text-decoration:none;font-size:12px;opacity:.75;display:block;margin-top:4px}
+.cap{position:absolute;bottom:0;margin:0;left:0;right:0;text-align:center;font-size:14px;font-weight:700;opacity:.8;pointer-events:none}
+.done{display:none;flex-wrap:wrap;justify-content:center;gap:10px;align-content:center;cursor:default}
+.pk.fin .done{display:flex}.pk.fin{height:auto;padding:8px 0}
+@media(min-width:640px){.pk .mini{width:calc(25% - 8px)}}.pk.fin .stack,.pk.fin .cap{display:none}
+.mini{width:calc(33% - 8px);max-width:150px;aspect-ratio:5/7;border-radius:12px;padding:5px;background:conic-gradient(from 200deg,#e8b4a8,#d9a441,#f5f1ea,#2f6f7a,#e8b4a8)}
+.mini .art{padding:9px;border-radius:8px}.mini .art span{font-size:clamp(17px,3.6vw,22px)}
+.redo{flex-basis:100%;display:flex;justify-content:center}
+.redo button{min-height:46px;border:0;border-radius:99px;text-decoration:underline;text-underline-offset:4px;background:transparent;color:inherit;font-weight:700;padding:0 20px;cursor:pointer}
+@keyframes sheen{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+.note{font-size:13px;opacity:.75;margin-top:14px}
+.mz{position:relative;margin:16px auto 0;touch-action:pan-y;width:min(100%,62dvh)}
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.4vw,12px)}
+.mc{aspect-ratio:4/5;border-radius:clamp(8px,1.6vw,14px);padding:clamp(6px,1.4vw,10px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:radial-gradient(120% 90% at var(--px) 15%,var(--a) 0,var(--b) 80%);overflow:hidden}
+.mc span{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(13px,2.8vw,20px);line-height:1}
+.mc small{font-size:clamp(9px,1.6vw,11px);opacity:.75;margin-top:2px}
+.lens{position:absolute;left:0;top:0;width:var(--d);height:var(--d);touch-action:none;cursor:grab;z-index:2;--d:clamp(104px,24vw,150px)}
+.lens:active{cursor:grabbing}
+.glass{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:7px solid #d9a441;box-shadow:0 0 0 2px #6b4a12 inset,0 0 0 2px #6b4a12,0 14px 30px rgba(0,0,0,.35);background:var(--of)}
+.glass::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55) 0,rgba(255,255,255,.08) 22%,transparent 45%);pointer-events:none}
+.zv{position:absolute;left:0;top:0;transform-origin:0 0}
+.hd{position:absolute;width:16px;height:calc(var(--d)*.62);left:calc(50% - 8px);top:50%;z-index:-1;transform-origin:50% 0;transform:rotate(-45deg) translateY(calc(var(--d)/2 - 6px));border-radius:8px;background:linear-gradient(90deg,#3a2414,#6b1e23 45%,#3a2414);box-shadow:0 8px 16px rgba(0,0,0,.3)}
+.hd::before{content:"";position:absolute;left:-3px;right:-3px;top:0;height:14px;border-radius:4px;background:#d9a441}
+.lens:focus-visible .glass{outline:3px solid var(--ink);outline-offset:3px}
+.mc{aspect-ratio:1}
+.pks .hm{font-size:clamp(22px,4.2vw,32px);line-height:1.05}
+.pks .lead{font-size:16px}
+</style>
+<section class="s pks" style="--bg:var(--of);--fg:var(--ink);--gl:#d9a441">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d hm">Now let's look back at everything God has given us <span class="sr">through Jesus Christ</span> this year.</h2>
+<div class="mz" id="mz"><div class="mg" id="montage"></div><div class="lens" id="lens" tabindex="0" role="slider" aria-label="Magnifying glass. Drag it, or use the arrow keys, to zoom into the photos."><div class="glass"><div class="zv" id="zv"></div></div><i class="hd" aria-hidden="true"></i></div></div>
+<p class="note">Drag the magnifying glass over the photos to zoom in. Photo spots: send the real photos and they go here.</p>
+</div>
+</section>
+
+<!-- Section 5 -->
+<style>
+.top{list-style:none;padding:0;margin:18px 0 0;border-top:1.5px solid currentColor}
+.top li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px;padding:12px 0;border-bottom:1.5px solid currentColor;font-weight:700;font-size:clamp(17px,3.4vw,22px);line-height:1.2}
+.top li>span,.ev .row>span{font-family:Anton,Impact,sans-serif;font-size:clamp(40px,8vw,60px);line-height:1;width:1.1em;text-align:center;color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+
+.ev li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:0}
+.ev .row{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px;padding:12px 0;cursor:pointer;font-weight:700;font-size:clamp(17px,3.4vw,22px);line-height:1.2}
+.ev .row:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ev .nm{justify-self:start;padding:2px 8px;margin-left:-8px;border-radius:6px;background-image:linear-gradient(var(--fg),var(--fg));background-repeat:no-repeat;background-size:0% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .45s cubic-bezier(.16,1,.3,1),color .3s}
+.ev .row:active{transform:scale(.98)}
+.ev .row{transition:transform .15s}
+.ev li.on .nm,.ev .row:active .nm{background-size:100% 100%;color:var(--bg)}
+.hrt{width:48px;height:48px;border:0;border-radius:50%;background:transparent;color:inherit;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.hrt svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;transition:fill .25s}
+.hrt:hover{background:rgba(255,255,255,.08)}.hrt:active{transform:scale(.88)}
+.hrt:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.hrt.liked svg{fill:currentColor;animation:beat .45s cubic-bezier(.16,1,.3,1)}
+.hrt{position:relative}
+.bh{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;pointer-events:none;animation:burst .9s cubic-bezier(.16,1,.3,1) forwards}
+.bh svg,.hrt.liked .bh svg{width:100%;height:100%;display:block;fill:var(--c);stroke:none;animation:none}
+@keyframes burst{0%{transform:translate(0,0) scale(.3) rotate(0);opacity:1}70%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(var(--s)) rotate(var(--r));opacity:0}}
+@keyframes beat{0%{transform:scale(.6)}50%{transform:scale(1.3)}100%{transform:scale(1)}}
+</style>
+<section class="s" style="--bg:var(--re);--fg:var(--of);--gl:#e8b4a8">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<h2 class="d hm">The moments on <span class="sr">repeat</span></h2>
+<p>Just like your top songs, these were the moments we kept coming back to.</p>
+<ol class="top st ev" id="events"></ol>
+<p style="font-size:14px;opacity:.8;margin-top:12px">Tap the heart on the gatherings you loved.</p>
+</div>
+</section>
+
+<!-- Form: favorite gathering -->
+<style>
+.form{display:grid;gap:12px;margin-top:16px}
+.form label{font-weight:700;font-size:15px;display:grid;gap:6px}
+.form select,.form input,.form textarea{font-size:16px;padding:12px 16px;border-radius:16px;border:1.5px solid currentColor;background:rgba(255,255,255,.55);color:var(--ink);min-height:50px;width:100%}
+.form textarea{min-height:70px;resize:vertical}
+.go{min-height:50px;border:0;border-radius:99px;background:var(--fg);color:var(--bg);font-weight:700;cursor:pointer;padding:0 26px;justify-self:start}
+.msg{font-weight:700;font-size:15px;min-height:1.5em;margin:0}
+.wall{display:grid;gap:8px;margin-top:18px}
+.wall div{border:1.5px solid currentColor;border-radius:16px;padding:12px 16px;font-size:15px}
+.wall b{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:21px;line-height:1.15}
+.wall small{opacity:.7}
+</style>
+<section class="s" style="--bg:var(--bu);--fg:var(--co);--gl:#e8b4a8">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d hm">What was your favorite gathering this year, <span class="sr">and why?</span></h2>
+<form class="form" id="favForm">
+<label>Event<select id="favEvent" required></select></label>
+<label>What made it special for you?<textarea id="favWhy" required maxlength="400"></textarea></label>
+<label>Your name (optional)<input id="favName" maxlength="60" autocomplete="name"></label>
+<button class="go" type="submit">Share it →</button>
+<p class="msg" id="favMsg" role="status"></p>
+</form>
+<div class="wall" id="favWall"></div>
+</div>
+</section>
+
+<!-- Section 6 -->
+<section class="s" style="--bg:var(--co);--fg:var(--bu);--gl:#e4572e">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<p class="lead">Of course, none of these gatherings would have happened on our own.</p>
+<p class="lead">Every event, every campaign, every blessing:</p>
+<h2 class="d h zm">All of it came from <span class="sr">His provision.</span></h2>
+</div>
+</section>
+
+<!-- Section 7 -->
+<section class="s" style="--bg:var(--of);--fg:var(--ink);--gl:#e8b4a8">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d hm">And He provided through <span class="sr">these channels</span></h2>
+<ol class="top st" id="plats"></ol>
+<h3 class="d" style="font-size:clamp(30px,6vw,48px);margin-top:24px;color:var(--em)">Every order was <span class="sr">an answered prayer.</span></h3>
+</div>
+</section>
+
+<!-- Section 8 -->
+<section class="s pks" style="--bg:var(--re);--fg:var(--of);--gl:#d9a441">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d hm">By His grace and love, <span class="sr">our place grew too.</span></h2>
+<div class="pk" id="places" role="button" tabindex="0" aria-label="Open the card pack"></div>
+<p class="lead" style="margin-top:18px">He gave us more space, because He's making room for more of what He's about to do.</p>
+</div>
+</section>
+
+<!-- Section 9 -->
+<section class="s" style="--bg:var(--pi);--fg:var(--ink);--gl:#2f6f7a">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<h2 class="d hm">And don't forget the books we finished <span class="sr">together this year</span></h2>
+<ol class="top st">
+<li><span>1</span><i>The Purpose Driven Life</i></li>
+<li><span>2</span>The Book of Habakkuk</li>
+</ol>
+</div>
+</section>
+
+<section class="s" style="--bg:var(--bu);--fg:var(--co);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d hm">Did you finish another book <span class="sr">this year?</span></h2>
+<p>Share it with us, whether it's a book of the Bible or not!</p>
+<form class="form" id="bookForm">
+<label>Book title<input id="bookTitle" required maxlength="120"></label>
+<label>What did it teach you?<textarea id="bookWhy" maxlength="400"></textarea></label>
+<label>Your name (optional)<input id="bookName" maxlength="60" autocomplete="name"></label>
+<button class="go" type="submit">Share it →</button>
+<p class="msg" id="bookMsg" role="status"></p>
+</form>
+<div class="wall" id="bookWall"></div>
+</div>
+</section>
+
+<!-- Section 10 -->
+<section class="s" style="--bg:var(--co);--fg:var(--bu);--gl:#e8b4a8">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<p class="lead">His love isn't only shown in the things we can see and touch.</p>
+<h2 class="d h zm">He speaks it to us <span class="sr">through His Word.</span></h2>
+<blockquote class="q"><p>“Your word is a lamp to my feet and a light to my path.”</p><b>Psalm 119:105 (ESV)</b></blockquote>
+</div>
+</section>
+
+<!-- Section 11 -->
+<style>
+.lu{margin:16px 0 4px;background:var(--re);color:var(--of);border-radius:24px;padding:clamp(20px,4vw,34px);text-align:center;position:relative;overflow:hidden}
+.lu::before{content:"";position:absolute;inset:-40% -20% auto auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e4572e 0,transparent 65%);opacity:.55;pointer-events:none}
+.lu>*{position:relative}
+.lu .yr{display:flex;justify-content:space-between;font-size:13px;font-weight:700;opacity:.8;margin-bottom:14px;max-width:none}
+.lu h4{margin:6px 0 4px;font-size:13px;font-weight:700;opacity:.75}
+.ln{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.08em .55em;line-height:1}
+.ln b{font-weight:400;cursor:default;transition:color .25s,transform .25s;display:inline-block}
+.ln b:hover,.ln b:active{color:#f0c27a;transform:skewX(-8deg) scale(1.04)}
+.ln i{font-style:normal;color:#e4572e;font-size:.5em}
+.ln.big{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,8.5vw,70px);margin-bottom:18px}
+.ln.big small{font-size:.42em;vertical-align:.95em;margin-right:.08em;opacity:.8}
+.ln.sm{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(30px,7vw,54px)}
+@media(max-width:600px){.ln.sm{display:grid;grid-template-columns:repeat(2,auto);justify-content:center}}
+.lu .rule{height:0;border-top:1.5px dashed rgba(245,241,234,.4);margin:4px 0 14px}
+</style>
+<section class="s" style="--bg:var(--of);--fg:var(--ink);--gl:#d9a441">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<h2 class="d hm">God used His servants to share His Word, His wisdom, and His knowledge.</h2>
+<p class="lead">But above all, they pointed us to <span class="sr" style="font-size:1.25em">His love.</span></p>
+<div class="lu"><p class="yr"><span>The 2026 Lineup</span><span>Spartan BTY</span></p>
+<h4>Pastors</h4><div class="ln big st" id="pastors"></div>
+<div class="rule"></div>
+<h4>Preachers</h4><div class="ln sm st" id="preachers"></div></div>
+<p style="margin-top:14px" class="sr lead">Thank you for pouring into us this year.</p>
+</div>
+</section>
+
+<!-- Monthly hashtags -->
+<style>
+.hx{list-style:none;padding:0;margin:20px 0 0;border-top:1.5px solid rgba(234,223,205,.35)}
+.hx li{display:grid;grid-template-columns:4.2em minmax(0,1fr);align-items:baseline;gap:12px;padding:10px 0;border-bottom:1.5px solid rgba(234,223,205,.35)}
+.hx small{font-size:14px;font-weight:700;opacity:.7}
+.hx b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:min(clamp(20px,6.4vw,50px),5.8dvh);line-height:1;overflow-wrap:anywhere;transition:color .25s,transform .25s;display:inline-block;transform-origin:0 50%}
+.hx b em{font-family:"Instrument Serif",serif;font-style:italic;color:#e4572e;margin-right:.04em}
+.hx li:hover b,.hx li:active b{color:#f0c27a;transform:skewX(-6deg)}
+</style>
+<section class="s" style="--bg:var(--co);--fg:var(--bu);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div>
+<div class="mq r" style="bottom:0;--mb:var(--bu);--mc:var(--co)"><span>#DueNa ✶ #JulHigh ✶ #Augostodo ✶ #TasteAndSeetYembre ✶ #OathToBear ✶ #NewVember ✶ #ThisEmber ✶ </span><span>#DueNa ✶ #JulHigh ✶ #Augostodo ✶ #TasteAndSeetYembre ✶ #OathToBear ✶ #NewVember ✶ #ThisEmber ✶ </span></div></div>
+<div class="in" style="padding-bottom:40px">
+<h2 class="d hm">The hashtags that<br><span class="sr">carried our year</span></h2>
+<p>Every month from June to December, we had a hashtag to hold on to.</p>
+<ol class="hx st" id="tags"></ol>
+</div>
+</section>
+
+<!-- Section 12: Closing -->
+<section class="s" style="--bg:var(--re);--fg:var(--of);--gl:#2f6f7a">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<h2 class="d h">And that's a wrap <span class="sr">on 2026.</span></h2>
+<p class="lead">The campaigns, the orders, the new floors, the books, the sermons…</p>
+<h3 class="d hm out">They were never the center.</h3>
+</div>
+</section>
+
+<style>
+.jw .mq{transform:rotate(-8deg);font-size:clamp(24px,5vw,40px)}
+</style>
+<section class="s jw" style="--bg:var(--co);--fg:var(--bu);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div><div class="glow b"></div>
+<div class="mq" style="top:14%;--mb:var(--re);--mc:var(--of)"><span>jesus was ✶ jesus was ✶ jesus was ✶ jesus was ✶ jesus was ✶ </span><span>jesus was ✶ jesus was ✶ jesus was ✶ jesus was ✶ jesus was ✶ </span></div>
+<div class="mq r" style="bottom:18%;--mb:var(--bu);--mc:var(--co)"><span>the center ✶ the center ✶ the center ✶ the center ✶ the center ✶ </span><span>the center ✶ the center ✶ the center ✶ the center ✶ the center ✶ </span></div></div>
+<div class="in" style="text-align:center">
+<h2 class="d zm" style="font-size:clamp(84px,22vw,190px);margin:0">Jesus <span class="sr">was.</span></h2>
+</div>
+</section>
+
+<section class="s" style="--bg:var(--re);--fg:var(--of);--gl:#d9a441">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<h3 class="d hm">He met us at <span class="sr">Peniel.</span></h3>
+<h3 class="d hm">He walked with us through the <span class="sr">Refiner's Fire.</span></h3>
+<p class="lead">He held us together when we couldn't hold on ourselves.</p>
+</div>
+</section>
+
+<section class="s" style="--bg:var(--pi);--fg:var(--ink);--gl:#e4572e">
+<div class="fx"><div class="glow a"></div></div>
+<div class="in">
+<p class="lead">This year wasn't about who was the best.</p>
+<h2 class="d h zm" style="color:var(--re)">It was about <span class="sr">the One who is.</span></h2>
+<blockquote class="q"><p>“Jesus Christ is the same yesterday and today and forever.”</p><b>Hebrews 13:8 (ESV)</b></blockquote>
+</div>
+</section>
+
+<section class="s" style="--bg:var(--of);--fg:var(--ink);--gl:#e8b4a8">
+<div class="fx"><div class="glow b"></div></div>
+<div class="in">
+<p class="lead">The same Refiner who walked with us through the fire of 2026</p>
+<h2 class="d h zm">is already waiting for us <span class="sr" style="color:var(--co)">in 2027.</span></h2>
+<p class="lead" style="margin-top:28px">Willing to be used by <span class="sr" style="font-size:1.2em">the Refiner?</span></p>
+</div>
+</section>
+
+<style>
+.again{margin-top:10px;min-height:46px;border:0;background:transparent;color:var(--fg);font-weight:700;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.again:hover{opacity:.75}
+</style>
+<section class="s" style="--bg:var(--re);--fg:var(--of);--gl:#d9a441">
+<div class="fx"><div class="glow a"></div>
+<div class="mq" style="bottom:0;--mb:var(--of);--mc:var(--re)"><span>all glory to jesus ✶ all glory to jesus ✶ all glory to jesus ✶ </span><span>all glory to jesus ✶ all glory to jesus ✶ all glory to jesus ✶ </span></div></div>
+<div class="in">
+<p class="lead">Thank you for showing up, Team.</p>
+<h1 class="d huge zm">All glory<br><span class="sr">to Jesus.</span></h1>
+<img class="logo" src="logo/logo-white.png" alt="Better Than Yesterday" width="1200" height="183" style="margin:18px 0 10px">
+<p style="margin-top:6px;font-weight:500;font-size:15px">Spartan BTY Inc. · 2026 Wrapped</p>
+<div><button class="again" id="again" type="button">↺ Watch again</button></div>
+</div>
+
+</section>
+
+</main>
+<nav id="nav"><button id="prev" type="button" aria-label="Previous">↑</button><span id="count"></span><button id="next" type="button" aria-label="Next">Next ↓</button></nav>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const events=["2026 Peniel Kick-off","Office Campaign","Our New Dwelling Place","Hope Family Fun Run (Sponsorship)","Back to the Essentials Campaign"];
+const plats=["Portal Orders","TikTok Orders","Shopee Orders","Lazada Orders","Website Orders"];
+const tones=[["#e8b4a8","#6b1e23"],["#d9a441","#123c45"],["#e4572e","#6b1e23"],["#2f6f7a","#1a1a1a"],["#f0c27a","#e4572e"]];
+const art=(t,i)=>`<div class="art" style="--a:${tones[i%5][0]};--b:${tones[i%5][1]}"><small>2026 Wrapped</small><div><span>${t}</span><u>Photo spot</u></div></div>`;
+function pack(el,name,items){
+  const n=items.length;let i=0,flipped=false,busy=false;
+  el.innerHTML=`<div class="pack"><div class="tp"><div class="sh"></div></div><div class="bd"><div class="sh"></div><small>Spartan BTY · 2026</small><strong>${name}</strong><em>Tap to open</em></div></div>
+  <div class="stack">${items.map((t,k)=>`<div class="card" style="--o:${k};z-index:${n-k}"><div class="bk"><img class="bkl" src="logo/logo-black.png" alt="Better Than Yesterday" width="1200" height="183"></div><div class="fr">${art(t,k)}</div></div>`).join('')}</div>
+  <div class="done">${items.map((t,k)=>`<div class="mini">${art(t,k)}</div>`).join('')}<div class="redo"><button type="button">↺ Open again</button></div></div>`;
+  const cards=[...el.querySelectorAll('.card')];
+  const setCap=()=>{};
+  const restack=()=>cards.forEach((c,k)=>{if(k>=i)c.style.setProperty('--o',k-i);});
+  function reset(){i=0;flipped=false;el.className='pk';cards.forEach((c,k)=>{c.className='card';c.style.setProperty('--o',k);});el.setAttribute('aria-label','Open the card pack');}
+  function act(){
+    if(busy||el.classList.contains('fin'))return;
+    if(!el.classList.contains('cards')){
+      if(el.classList.contains('open'))return;
+      el.classList.add('open');busy=true;
+      setTimeout(()=>{el.classList.add('cards');busy=false;setCap();el.setAttribute('aria-label','Reveal the next card');},650);
+      return;
+    }
+    const c=cards[i];
+    if(!flipped){c.classList.add('flip');flipped=true;setCap();return;}
+    c.classList.add('gone');i++;flipped=false;restack();
+    if(i>=n){busy=true;setTimeout(()=>{el.classList.add('fin');busy=false;},450);}else setCap();
+  }
+  el.addEventListener('click',e=>{if(e.target.closest('.redo button')){reset();return;}act();});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});
+}
+{
+  const cats=["Campaigns","LBS","Fellowships","Missions"],mg=$('montage'),mz=$('mz'),lens=$('lens'),zv=$('zv'),Z=2.4;
+  let h='';for(let r=0;r<4;r++)cats.forEach((c,k)=>{const t=tones[(k+r)%5];h+=`<div class="mc" style="--a:${t[0]};--b:${t[1]};--px:${20+r*20}%"><span>${c}</span><small>Photo spot</small></div>`;});
+  mg.innerHTML=h;
+  let x=0,y=0;
+  function sync(){const R=lens.offsetWidth/2;zv.innerHTML!==''||(zv.innerHTML='<div class="mg">'+h+'</div>');zv.firstChild.style.width=mg.offsetWidth+'px';
+    lens.style.left=(x-R)+'px';lens.style.top=(y-R)+'px';zv.style.transform=`translate(${R-7-x*Z}px,${R-7-y*Z}px) scale(${Z})`;}
+  function place(nx,ny){x=Math.max(0,Math.min(mg.offsetWidth,nx));y=Math.max(0,Math.min(mg.offsetHeight,ny));sync();}
+  const at=e=>{const b=mz.getBoundingClientRect(),k=(b.width/mz.offsetWidth)||1;return [(e.clientX-b.left)/k,(e.clientY-b.top)/k];};
+  let drag=false,off=[0,0];
+  lens.addEventListener('pointerdown',e=>{e.preventDefault();drag=true;const p=at(e);off=[p[0]-x,p[1]-y];try{lens.setPointerCapture(e.pointerId)}catch(_){}});
+  lens.addEventListener('pointermove',e=>{if(!drag)return;const p=at(e);place(p[0]-off[0],p[1]-off[1]);});
+  const stop=()=>{drag=false};lens.addEventListener('pointerup',stop);lens.addEventListener('pointercancel',stop);
+  mg.addEventListener('click',e=>{const p=at(e);place(p[0],p[1]);});
+  lens.addEventListener('keydown',e=>{const d={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(d){e.preventDefault();place(x+d[0],y+d[1]);}});
+  const ro=new ResizeObserver(()=>{if(!x&&!y){x=mg.offsetWidth*.62;y=mg.offsetHeight*.38;}place(x,y);});ro.observe(mg);
+}
+pack($('places'),'Our Place',["Dwelling Place","Lobby","3rd Floor","4th Floor","Sara Building"]);
+const list=a=>a.map((t,i)=>`<li><span>${i+1}</span>${t}</li>`).join('');
+function burst(h){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const cs=['#f5f1ea','#e8b4a8','#e4572e','#d9a441','#cfdcdc'];
+  for(let k=0;k<12;k++){
+    const a=(k/12)*Math.PI*2+Math.random()*.4,d=34+Math.random()*30;
+    const sp=document.createElement('span');sp.className='bh';
+    sp.style.cssText=`--x:${(Math.cos(a)*d).toFixed(1)}px;--y:${(Math.sin(a)*d-10).toFixed(1)}px;--s:${(.6+Math.random()*.7).toFixed(2)};--r:${(Math.random()*80-40).toFixed(0)}deg;--c:${cs[k%5]}`;
+    sp.innerHTML=heart;h.appendChild(sp);setTimeout(()=>sp.remove(),950);
+  }
+}
+let likes=[];try{likes=JSON.parse(localStorage.getItem('bty26-likes')||'[]')}catch(x){}
+const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 7.9 3.4 4.5 6.9 4.5c2.1 0 3.6 1.2 4.1 2.4h2c.5-1.2 2-2.4 4.1-2.4 3.5 0 5.6 3.4 4.3 6.7-1.9 4.7-9.4 9.3-9.4 9.3z"/></svg>';
+$('events').innerHTML=events.map((t,i)=>`<li><button class="row" type="button" aria-pressed="false"><span>${i+1}</span><b class="nm">${t}</b></button><button class="hrt${likes.includes(i)?' liked':''}" type="button" data-i="${i}" aria-pressed="${likes.includes(i)}" aria-label="Love ${t}">${heart}</button></li>`).join('');
+$('events').addEventListener('click',e=>{
+  const h=e.target.closest('.hrt');
+  if(h){const k=+h.dataset.i,on=!h.classList.contains('liked');h.classList.toggle('liked',on);if(on)burst(h);h.setAttribute('aria-pressed',on);likes=on?[...likes,k]:likes.filter(x=>x!==k);try{localStorage.setItem('bty26-likes',JSON.stringify(likes))}catch(x){}return;}
+  const r=e.target.closest('.row');if(!r)return;
+  const li=r.parentElement,open=!li.classList.contains('on');
+  [...$('events').children].forEach(x=>{x.classList.remove('on');x.querySelector('.row').setAttribute('aria-pressed','false');});
+  if(open){li.classList.add('on');r.setAttribute('aria-pressed','true');}
+});
+$('plats').innerHTML=list(plats);
+$('favEvent').innerHTML='<option value="">Choose an event</option>'+events.concat(["Another gathering"]).map(e=>`<option>${e}</option>`).join('');
+const lu=(a,pre)=>a.map((n,i)=>`<b>${pre?'<small>Ptr.</small>':''}${n}</b>`).join('');
+$('pastors').innerHTML=lu(["Jebey","Bong","Peter","Khrizzia"],true);
+$('tags').innerHTML=[["June","DueNa"],["July","JulHigh"],["August","Augostodo"],["September","TasteAndSeetYembre"],["October","OathToBear"],["November","NewVember"],["December","ThisEmber"]].map(([m,t])=>`<li><small>${m}</small><b><em>#</em>${t}</b></li>`).join('');
+$('preachers').innerHTML=lu(["Ferns","Baron","Paulo","Roove"],false);
+
+const deck=$('deck'),slides=[...deck.querySelectorAll('.s')],n=slides.length;
+let cur=0;
+function paint(){
+  slides.forEach((s,i)=>s.classList.toggle('act',i===cur));
+  const cs=getComputedStyle(slides[cur]);
+  document.body.style.setProperty('--fgc',cs.color);
+  document.body.style.setProperty('--bgc',cs.backgroundColor);
+  $('count').textContent=(cur+1)+' / '+n;
+  $('prev').disabled=cur===0;
+  $('next').disabled=cur===n-1;
+}
+function go(i){i=Math.max(0,Math.min(n-1,i));slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});}
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){const k=slides.indexOf(x.target);if(k!==cur){cur=k;paint();}}});},{root:deck,rootMargin:'-45% 0px -45% 0px',threshold:0});
+slides.forEach(sl=>io.observe(sl));
+const io2=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io2.unobserve(x.target);}});},{root:deck,threshold:.15});
+slides.forEach(sl=>io2.observe(sl));
+$('prev').addEventListener('click',()=>go(cur-1));
+$('next').addEventListener('click',()=>go(cur+1));
+$('again').addEventListener('click',()=>go(0));
+paint();
+
+/* Logo: try common file names, hide if none is found */
+document.querySelectorAll('img.logo,img.bkl').forEach(img=>{
+  const base=img.getAttribute('src').replace(/\.png$/,'');
+  const tries=['.png.png','.PNG','.jpg','.jpeg','.webp','.svg'].map(x=>base+x).concat(['logo/BTY_PNG_White.png','logo/BTY_PNG_White','logo-white.png']);
+  let k=0;
+  const next=()=>{if(k<tries.length){img.src=tries[k++];}else{img.style.display='none';}};
+  img.addEventListener('error',next);
+  if(img.complete&&img.naturalWidth===0)next();
+});
+
+/* Fit every screen to one viewport */
+function fit(sl){
+  const inn=sl.querySelector('.in');if(!inn)return;
+  inn.style.transform='';sl.classList.remove('fit');
+  const cs=getComputedStyle(sl),avail=sl.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),h=inn.offsetHeight;
+  if(h>avail+1){const k=Math.max(.5,avail/h);sl.classList.add('fit');inn.style.transform=`translateY(${Math.max(0,(avail-h*k)/2)}px) scale(${k})`;}
+}
+const fitAll=()=>slides.forEach(fit);
+const fro=new ResizeObserver(es=>es.forEach(x=>fit(x.target.closest('.s'))));
+slides.forEach(sl=>{const inn=sl.querySelector('.in');if(inn)fro.observe(inn);});
+window.addEventListener('resize',fitAll);
+try{document.fonts.ready.then(fitAll)}catch(e){}
+fitAll();
+
+/* Shared answers */
+let db=null;
+const cfg={fav:{col:"favorites",wall:$('favWall'),msg:$('favMsg'),row:d=>`<div><b>${esc(d.event)}</b>${esc(d.why)}<br><small>${d.name?'— '+esc(d.name):'— a teammate'}</small></div>`},
+  book:{col:"books",wall:$('bookWall'),msg:$('bookMsg'),row:d=>`<div><b>${esc(d.title)}</b>${esc(d.why)}${d.why?'<br>':''}<small>${d.name?'— '+esc(d.name):'— a teammate'}</small></div>`}};
+const local={fav:[],book:[]};
+function draw(k,rows){const c=cfg[k];c.wall.innerHTML=rows.length?'<p class="msg">What the team shared</p>'+rows.slice(0,3).map(c.row).join(''):'';}
+function watch(k){
+  const c=cfg[k];
+  const tm=setTimeout(()=>{c.msg.textContent='Still loading the team\'s answers…';},10000);
+  try{
+    db.collection(c.col).orderBy('at','desc').limit(30).onSnapshot(s=>{clearTimeout(tm);if(c.msg.textContent.startsWith('Still'))c.msg.textContent='';draw(k,s.docs.map(d=>d.data()));},()=>{clearTimeout(tm);c.msg.textContent='Couldn\'t load the team\'s answers right now.';});
+  }catch(e){clearTimeout(tm);}
+}
+async function save(k,data,form){
+  const c=cfg[k];
+  data.at=Date.now();
+  if(!db){local[k].unshift(data);draw(k,local[k]);c.msg.textContent='Saved here for you. Sign in to share with the team.';form.reset();return;}
+  c.msg.textContent='Sharing…';
+  try{
+    await db.doc(c.col+'/'+Date.now().toString(36)+Math.random().toString(36).slice(2,8)).set(data);
+    c.msg.textContent='Thank you for sharing!';form.reset();
+  }catch(e){c.msg.textContent='Couldn\'t share that. You may only have view access to this page.';}
+}
+$('favForm').addEventListener('submit',e=>{e.preventDefault();save('fav',{event:$('favEvent').value,why:$('favWhy').value.trim(),name:$('favName').value.trim()},e.target);});
+$('bookForm').addEventListener('submit',e=>{e.preventDefault();save('book',{title:$('bookTitle').value.trim(),why:$('bookWhy').value.trim(),name:$('bookName').value.trim()},e.target);});
+try{window.claude?.use?.('db').then(d=>{db=d;if(db){watch('fav');watch('book');}}).catch(()=>{});}catch(e){}
+}
+</script>
+</body>
+</html>
